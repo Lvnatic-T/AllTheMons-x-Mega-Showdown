@@ -1,5 +1,5 @@
 ## v5.1 Changelog:
-## Compatible with Cobblemon 1.8.3 & Mega Showdown 1.3.1+
+## Compatible with Cobblemon 1.8.4 & Mega Showdown 1.4+
 - Removed Fearow animations since Cobblemon added better ones
 ## Official Curseforge release
 - AllTheMons is now officially uploaded on Curseforge!
