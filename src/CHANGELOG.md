@@ -1,11 +1,11 @@
 ## v5.1 Changelog:
 ## Compatible with Cobblemon 1.8.4 & Mega Showdown 1.4+
-- Removed Fearow animations since Cobblemon added better ones
 ## Official Curseforge release
 - AllTheMons is now officially uploaded on Curseforge!
-- With the official Curse release the **license** also changed, more on that at the end of this changelog
+- With the official release the **license** also changed, more on that at the end of this changelog
 - No more shady people reuploading it who might infect it with malware or made other secret changes, you can now get it from your trusty lil friend Lvnatic!
 ## Additions:
+- Added animations to Lokix _(by Skieye)_
 - Added Tatsugiri & Chesnaught animations
 - Added herd spawns & alpha eyes to Frigibax
 - Added alpha spawns & alpha eyes to Baxcalibur
@@ -15,8 +15,9 @@
 - Updated Runerigus animations & model
 - Updated Espurr, Hawlucha, Infernape, Meowstic, Politoed & Vaporeon animations
 ## Miscellaneous & Fixes:
-- Arceus Plate recipes were updated to match the new MSD 1.4.0 plate tag
 - Added an Alphas & Herds tab to our [spawn spreadsheet](https://drive.google.com/drive/u/0/folders/1z8Aw5CXDzHxmQFOLSItMGiAtn2KDOz_b)
+- Removed Fearow animations since Cobblemon added better ones
+- Arceus Plate recipes were updated to match the new MSD 1.4.0 plate tag
 - Fixed Hoopa not being able to spawn since Cobblemon removed the End City preset
 ## License Update:
 The ALLTHEMONS LICENSE was updated from v 3.2 to v3.3. Already released versions are not affected by the changes and Servers & Modpacks that already got permission **do not** have to regain - those will carry over
